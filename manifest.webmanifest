@@ -1,0 +1,12 @@
+{
+  "name": "记账本 V051",
+  "short_name": "记账本 V051",
+  "description": "个人记账本（手动记账版 · 可导入归集 + 手动补录）",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419"
+}
